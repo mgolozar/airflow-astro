@@ -1,0 +1,239 @@
+[2025-08-21T09:04:59.042+0000] {processor.py:186} INFO - Started process (PID=275) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:04:59.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:04:59.046+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:04:59.045+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:04:59.080+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:04:59.075+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/sdk_smoke_test.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/sdk_smoke_test.py", line 1, in <module>
+    from airflow.sdk.definitions.asset import asset
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2025-08-21T09:04:59.082+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:04:59.115+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.079 seconds
+[2025-08-21T09:05:26.409+0000] {processor.py:186} INFO - Started process (PID=285) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:26.410+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:05:26.413+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.413+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:26.447+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:26.665+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.664+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:exampledag
+[2025-08-21T09:05:26.674+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.674+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:exampledag
+[2025-08-21T09:05:26.679+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.679+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:exampledag
+[2025-08-21T09:05:26.687+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.687+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:exampledag
+[2025-08-21T09:05:26.693+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.693+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:exampledag
+[2025-08-21T09:05:26.700+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.699+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:exampledag
+[2025-08-21T09:05:26.706+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.706+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:exampledag
+[2025-08-21T09:05:26.707+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.707+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:05:26.720+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.720+0000] {dag.py:3262} INFO - Creating ORM DAG for exampledag
+[2025-08-21T09:05:26.721+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:26.721+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:05:26.740+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.336 seconds
+[2025-08-21T09:05:56.822+0000] {processor.py:186} INFO - Started process (PID=295) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:56.823+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:05:56.826+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:56.826+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:56.859+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:05:56.900+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:56.899+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:05:56.917+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:05:56.917+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:05:56.945+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.130 seconds
+[2025-08-21T09:06:27.807+0000] {processor.py:186} INFO - Started process (PID=305) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:27.809+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:06:27.811+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:27.811+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:27.830+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:27.865+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:27.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:06:27.883+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:27.883+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:06:27.903+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.103 seconds
+[2025-08-21T09:06:58.868+0000] {processor.py:186} INFO - Started process (PID=315) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:58.870+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:06:58.873+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:58.872+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:58.891+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:06:58.921+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:58.921+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:06:58.938+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:06:58.938+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:06:58.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.100 seconds
+[2025-08-21T09:07:29.050+0000] {processor.py:186} INFO - Started process (PID=325) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:29.051+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:07:29.055+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:29.054+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:29.077+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:29.115+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:29.115+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:07:29.137+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:29.137+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:07:29.171+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.127 seconds
+[2025-08-21T09:07:59.785+0000] {processor.py:186} INFO - Started process (PID=335) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:59.787+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:07:59.790+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:59.790+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:59.808+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:07:59.844+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:59.844+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:07:59.861+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:07:59.861+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:07:59.893+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.113 seconds
+[2025-08-21T09:08:30.844+0000] {processor.py:186} INFO - Started process (PID=345) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:08:30.845+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:08:30.847+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:08:30.847+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:08:30.864+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:08:30.899+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:08:30.899+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:08:30.915+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:08:30.915+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:08:30.936+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.098 seconds
+[2025-08-21T09:09:02.766+0000] {processor.py:186} INFO - Started process (PID=350) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:02.767+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:09:02.769+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:02.769+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:02.789+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:02.823+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:02.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:09:02.838+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:02.838+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:09:02.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.099 seconds
+[2025-08-21T09:09:35.776+0000] {processor.py:186} INFO - Started process (PID=360) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:35.777+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:09:35.780+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:35.780+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:35.800+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:09:35.832+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:35.831+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:09:35.844+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:09:35.844+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:09:35.861+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.090 seconds
+[2025-08-21T09:10:07.830+0000] {processor.py:186} INFO - Started process (PID=370) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:07.831+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:10:07.834+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:07.833+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:07.849+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:07.878+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:07.878+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:10:07.891+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:07.891+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:10:07.910+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.085 seconds
+[2025-08-21T09:10:40.819+0000] {processor.py:186} INFO - Started process (PID=380) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:40.820+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:10:40.823+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:40.822+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:40.841+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:10:40.873+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:40.873+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:10:40.887+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:10:40.887+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:10:40.913+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.098 seconds
+[2025-08-21T09:13:01.129+0000] {processor.py:186} INFO - Started process (PID=175) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:01.130+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:13:01.133+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:01.133+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:01.162+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:01.210+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:01.210+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:13:01.231+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:01.231+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:13:01.266+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.144 seconds
+[2025-08-21T09:13:32.144+0000] {processor.py:186} INFO - Started process (PID=185) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:32.145+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:13:32.148+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:32.148+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:32.165+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:13:32.198+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:32.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:13:32.215+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:13:32.214+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:13:32.234+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.095 seconds
+[2025-08-21T09:14:03.154+0000] {processor.py:186} INFO - Started process (PID=195) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:03.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:14:03.159+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:03.159+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:03.177+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:03.216+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:03.215+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:14:03.231+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:03.230+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:14:03.250+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.102 seconds
+[2025-08-21T09:14:34.166+0000] {processor.py:186} INFO - Started process (PID=205) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:34.167+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:14:34.172+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:34.171+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:34.191+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:14:34.225+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:34.225+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:14:34.241+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:14:34.241+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:14:34.266+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.107 seconds
+[2025-08-21T09:15:05.188+0000] {processor.py:186} INFO - Started process (PID=215) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:05.189+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:15:05.193+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:05.193+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:05.212+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:05.252+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:05.252+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:15:05.268+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:05.268+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:15:05.292+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.109 seconds
+[2025-08-21T09:15:35.341+0000] {processor.py:186} INFO - Started process (PID=225) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:35.342+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:15:35.347+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:35.347+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:35.370+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:15:35.401+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:35.401+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:15:35.415+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:15:35.414+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:15:35.442+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.108 seconds
+[2025-08-21T09:16:05.752+0000] {processor.py:186} INFO - Started process (PID=235) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:05.753+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:16:05.756+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:05.756+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:05.774+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:05.807+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:05.807+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:16:05.821+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:05.820+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:16:05.849+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.104 seconds
+[2025-08-21T09:16:36.752+0000] {processor.py:186} INFO - Started process (PID=245) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:36.753+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:16:36.757+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:36.756+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:36.772+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:16:36.805+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:36.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:16:36.824+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:16:36.823+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:16:36.847+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.103 seconds
+[2025-08-21T09:17:07.745+0000] {processor.py:186} INFO - Started process (PID=255) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:07.746+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:17:07.749+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:07.748+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:07.768+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:07.807+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:07.807+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:17:07.826+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:07.826+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:17:07.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.121 seconds
+[2025-08-21T09:17:39.775+0000] {processor.py:186} INFO - Started process (PID=265) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:39.776+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:17:39.780+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:39.780+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:39.802+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:17:39.833+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:39.832+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:17:39.846+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:17:39.846+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:17:39.864+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.096 seconds
+[2025-08-21T09:18:11.864+0000] {processor.py:186} INFO - Started process (PID=275) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:11.866+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:18:11.868+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:11.868+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:11.889+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:11.928+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:11.927+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:18:11.944+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:11.944+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:18:11.967+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.109 seconds
+[2025-08-21T09:18:44.922+0000] {processor.py:186} INFO - Started process (PID=285) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:44.923+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:18:44.926+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:44.926+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:44.946+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:18:44.975+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:44.975+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:18:44.989+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:18:44.988+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:18:45.015+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.101 seconds
+[2025-08-21T09:19:17.937+0000] {processor.py:186} INFO - Started process (PID=295) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:17.938+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:19:17.940+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:17.939+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:17.955+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:17.988+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:17.988+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:19:18.000+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:18.000+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:19:18.029+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.097 seconds
+[2025-08-21T09:19:48.100+0000] {processor.py:186} INFO - Started process (PID=308) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:48.101+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:19:48.104+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:48.104+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:48.125+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:19:48.161+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:48.160+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:19:48.179+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:19:48.179+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:19:48.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.117 seconds
+[2025-08-21T09:20:19.386+0000] {processor.py:186} INFO - Started process (PID=315) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:19.387+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:20:19.390+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:19.389+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:19.410+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:19.443+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:19.443+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:20:19.459+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:19.459+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:20:19.480+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.100 seconds
+[2025-08-21T09:20:52.416+0000] {processor.py:186} INFO - Started process (PID=325) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:52.417+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:20:52.420+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:52.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:52.437+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:20:52.470+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:52.469+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:20:52.482+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:20:52.482+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:20:52.507+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.097 seconds
+[2025-08-21T09:21:24.433+0000] {processor.py:186} INFO - Started process (PID=335) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:24.435+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:21:24.438+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:24.437+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:24.461+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:24.497+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:24.497+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:21:24.513+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:24.513+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:21:24.537+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.111 seconds
+[2025-08-21T09:21:57.461+0000] {processor.py:186} INFO - Started process (PID=345) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:57.462+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:21:57.465+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:57.465+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:57.483+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:21:57.516+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:57.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:21:57.529+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:21:57.529+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:21:57.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.104 seconds
+[2025-08-21T09:22:30.482+0000] {processor.py:186} INFO - Started process (PID=355) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:22:30.484+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:22:30.488+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:22:30.487+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:22:30.507+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:22:30.540+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:22:30.540+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:22:30.556+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:22:30.555+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:22:30.582+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.104 seconds
+[2025-08-21T09:23:02.570+0000] {processor.py:186} INFO - Started process (PID=365) to work on /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:23:02.571+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/sdk_smoke_test.py for tasks to queue
+[2025-08-21T09:23:02.573+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:23:02.573+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:23:02.596+0000] {processor.py:925} INFO - DAG(s) 'exampledag' retrieved from /opt/airflow/dags/sdk_smoke_test.py
+[2025-08-21T09:23:02.630+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:23:02.629+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-08-21T09:23:02.642+0000] {logging_mixin.py:190} INFO - [2025-08-21T09:23:02.642+0000] {dag.py:4180} INFO - Setting next_dagrun for exampledag to None, run_after=None
+[2025-08-21T09:23:02.667+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/sdk_smoke_test.py took 0.103 seconds

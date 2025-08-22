@@ -1,0 +1,11 @@
+id,name,age,city,salary,department,hire_date
+1,John Smith,28,New York,75000,Engineering,2023-01-15
+2,Sarah Johnson,32,Los Angeles,82000,Sales,2022-08-20
+3,Michael Brown,29,Chicago,78000,Development,2023-03-10
+4,Emily Davis,35,San Francisco,90000,Management,2021-11-05
+5,David Wilson,31,Boston,76000,Support,2023-06-18
+6,Lisa Anderson,27,Seattle,70000,Marketing,2023-09-12
+7,Robert Taylor,33,Austin,85000,Research,2022-12-03
+8,Jennifer Martinez,30,Denver,72000,Sales,2023-04-25
+9,Christopher Garcia,34,Miami,88000,Engineering,2022-07-14
+10,Amanda Rodriguez,26,Portland,68000,Support,2023-10-30
