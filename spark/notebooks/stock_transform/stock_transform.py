@@ -31,6 +31,7 @@ if __name__ == '__main__':
             .config("fs.s3a.attempts.maximum", "1") \
             .config("fs.s3a.connection.establish.timeout", "5000") \
             .config("fs.s3a.connection.timeout", "10000") \
+            .config("spark.sql.session.timeZone", "UTC") \
             .getOrCreate()
 
         # Read a JSON file from an MinIO bucket using the access key, secret key, 

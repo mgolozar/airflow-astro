@@ -21,6 +21,7 @@ from airflow.hooks.base import BaseHook
 from airflow.sensors.base import PokeReturnValue
 from airflow.operators.python import PythonOperator
 from datetime import datetime
+import pendulum
 from include.stock_market.tasks import _get_stock_prices, _store_prices, _get_formatted_csv,BUCKET_NAME
 from airflow.providers.docker.operators.docker import DockerOperator
 
@@ -32,7 +33,7 @@ SYMBOL='NVDA'
 
 @dag(
     dag_id="stock_market",
-    start_date=datetime(2025, 7, 1),
+    start_date=pendulum.datetime(2025, 7, 1, tz="UTC"),
     schedule='@daily',
     catchup=False,
     tags=['stock-market'],
@@ -96,7 +97,8 @@ def stock_market():
         xcom_all=False,
         mount_tmp_dir=False,
         environment={
-            'SPARK_APPLICATION_ARGS': '{{ ti.xcom_pull(task_ids="store_prices") }}'
+            'SPARK_APPLICATION_ARGS': '{{ ti.xcom_pull(task_ids="store_prices") }}',
+            'TZ': 'UTC'
         }
     )
 
