@@ -4,8 +4,8 @@ from airflow.operators.empty import EmptyOperator
 from pendulum import datetime
 from datetime import timedelta
 from airflow.datasets import Dataset
-
-DATASET_COCKTAIL=Dataset("/tmp/cocktail.json")
+from include.helpers.datasets import DATASET_COCKTAIL
+ 
 
 @dag(
     dag_id="ecom",
