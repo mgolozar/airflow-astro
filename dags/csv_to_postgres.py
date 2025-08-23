@@ -2,6 +2,7 @@ from airflow.decorators import dag
 from airflow.operators.python import PythonOperator
 from airflow.providers.postgres.hooks.postgres import PostgresHook
 from airflow.models import Variable
+from include.stock_market.tasks import _handle_failed_dag_run
 import pandas as pd
 import logging
 from datetime import datetime
@@ -18,7 +19,8 @@ POSTGRES_CONN_ID = Variable.get("postgres_conn_id", "postgres_default")
     start_date=datetime(2025, 1, 1),
     catchup=False,
     tags=['etl', 'csv', 'postgres', 'data-loading'],
-    description="ETL pipeline to load CSV data into PostgreSQL database"
+    description="ETL pipeline to load CSV data into PostgreSQL database",
+    on_failure_callback=_handle_failed_dag_run
 )
 def csv_to_postgres_etl():
     """

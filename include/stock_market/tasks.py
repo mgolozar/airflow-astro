@@ -52,3 +52,19 @@ def _get_formatted_csv(path):
             return obj.object_name.strip()
 
     return AirflowNotFoundException('The csv file does not exist')        
+
+
+
+def _handle_failed_dag_run(context):
+    print(f"Dag run {context['dag_run'].dag_id} failed")
+    print(f"Error: {context['exception']}")
+    print(f"Traceback: {context['exception_traceback']}")
+    print(f"Dag run id: {context['dag_run'].run_id}")
+    print(f"Dag run start: {context['dag_run'].start_date}")
+    print(f"Dag run end: {context['dag_run'].end_date}")
+    print(f"Dag run state: {context['dag_run'].state}")
+    print(f"Dag run conf: {context['dag_run'].conf}")
+    print(f"Dag run data_interval_start: {context['dag_run'].data_interval_start}")
+    print(f"Dag run data_interval_end: {context['dag_run'].data_interval_end}")
+    print(f"Dag run data_interval_start: {context['dag_run'].data_interval_start}")
+    print(f"Dag run data_interval_end: {context['dag_run'].data_interval_end}")
