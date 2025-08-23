@@ -124,8 +124,24 @@ def stock_market():
         }
        
     )
-    # Single-task DAG for now: execute the availability sensor
-    is_api_available() >> get_stock_prices >> store_prices  >> format_prices >>get_formatted_csv >>load_to_dw
+    # Verify data loaded into DW
+    def _verify_dw_load():
+        from airflow.providers.postgres.hooks.postgres import PostgresHook
+        hook = PostgresHook(postgres_conn_id='postgres')
+        result = hook.get_first("SELECT COUNT(*) FROM public.stock_market")
+        row_count = int(result[0]) if result else 0
+        if row_count <= 0:
+            raise ValueError("No rows found in public.stock_market after load")
+        print(f"Loaded rows in public.stock_market: {row_count}")
+        return row_count
+
+    verify_dw_load = PythonOperator(
+        task_id='verify_dw_load',
+        python_callable=_verify_dw_load
+    )
+
+    # Orchestrate tasks
+    is_api_available() >> get_stock_prices >> store_prices  >> format_prices >> get_formatted_csv >> load_to_dw >> verify_dw_load
 
 # Initialize the DAG
 stock_market()
